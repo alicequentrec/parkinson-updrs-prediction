@@ -1,0 +1,9 @@
+[
+  "tests/test_setup.py::test_bob_skill_permission_is_toggled",
+  "tests/test_setup.py::test_bob_skills_are_installed",
+  "tests/test_setup.py::test_hub_accepts_the_api_key",
+  "tests/test_setup.py::test_python_version_is_3_12_or_newer",
+  "tests/test_setup.py::test_skore_cli_is_installed",
+  "tests/test_setup.py::test_skore_file_is_complete",
+  "tests/test_setup.py::test_virtual_environment_is_active"
+]
